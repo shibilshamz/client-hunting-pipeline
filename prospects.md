@@ -165,3 +165,11 @@ Status: `not-selected` · `unverified` · `drafted` · `sent` · `replied` · `n
 | 2026-11-27 | KILONEWTONS | kilonewtons.com | — | Document Controller + AI Engineer (11-20) | — | — | — | — | — | not-selected | EXCLUDED: builds own AI/software |
 | 2026-11-27 | Stylo | unknown | — | Admin Services + Financial Ops Coordinator (11-15/18) | — | — | — | — | — | not-selected | EXCLUDED: unclear business |
 | 2026-11-27 | Met T&S | unknown | — | Visa Operator / PRO Assistant (11-24) | — | — | — | — | — | not-selected | EXCLUDED: large EPC group |
+| 2026-11-30 | Al Maha Properties LLC | almahadubai.com | 78 | #4+#7 Admin & Sales Coordinator (11-05): lead trackers, sales reports | Mehjabeen Khan | CEO | maha@almahadubai.com | VERIFIED (RocketReach A) | WA +971505534631 (website wa.me); office +971 4 354 3102; linkedin.com/in/mehjabeen-khan-b5459558 | drafted | WhatsApp first; Business Bay RE brokerage + property mgmt since 1998 |
+| 2026-11-30 | Mint Stay Homes Rental | themintstay.com | 76 | #4+#7 Operations Coordinator (11-17): cleaning schedules, vendor follow-up, logs | Fadi Shamaa | Founder & COO | fadi@themintstay.com | VERIFIED (RocketReach A) | WA +971521296454 (website contact page); hello@themintstay.com; CEO Rami Shamaa; linkedin.com/in/fadi-shamaa | drafted | WhatsApp first; Dubai holiday homes |
+| 2026-11-30 | Shabbir Enterprises LLC | shabbirenterprises.com | 73 | #4+#7 Sales Coordinator (11-25): quotations, CRM, sales reports | — | — | — | — | — | not-selected | 3rd place; lifting/safety equipment supplier — good next-run candidate |
+| 2026-11-30 | Mena Trading Sole Proprietorship LLC | unknown | 58 | #4 Logistics Coordinator (11-15) | — | — | — | — | — | not-selected | Sharjah flowers/gifting delivery |
+| 2026-11-30 | enzo living interiors | unknown | 58 | #4 EA & Sales Coordinator (11-13) | — | — | — | — | — | not-selected | |
+| 2026-11-30 | Sonic Electronics & Trading WL | unknown | 58 | #4 Logistics Coordinator (11-08) | — | — | — | — | — | not-selected | |
+| 2026-11-30 | Euro Novelties LLC | unknown | 58 | #4 Logistics Coordinator (11-05) | — | — | — | — | — | not-selected | |
+| 2026-11-30 | Choiks Services LLC | choiks.com | — | Logistics Coordinator (11-22) | — | — | — | — | — | not-selected | EXCLUDED: Doha (Qatar) business-setup firm |
