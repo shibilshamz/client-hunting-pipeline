@@ -173,3 +173,12 @@ Status: `not-selected` · `unverified` · `drafted` · `sent` · `replied` · `n
 | 2026-11-30 | Sonic Electronics & Trading WL | unknown | 58 | #4 Logistics Coordinator (11-08) | — | — | — | — | — | not-selected | |
 | 2026-11-30 | Euro Novelties LLC | unknown | 58 | #4 Logistics Coordinator (11-05) | — | — | — | — | — | not-selected | |
 | 2026-11-30 | Choiks Services LLC | choiks.com | — | Logistics Coordinator (11-22) | — | — | — | — | — | not-selected | EXCLUDED: Doha (Qatar) business-setup firm |
+| 2026-12-02 | HAYATT Real Estate LLC (Hayatt Group FM) | hayattrealestate.ae | 83 | #4+#7 Assistant Accountant (11-19): invoices, LPOs, AR aging reports | Lalit Hemnani | Managing Director | lalit@hayattrealestate.ae | VERIFIED (RocketReach A) | WA +97126413373 (website wa.me, general line); office@hayattgroup.ae; 600 542928; linkedin.com/in/lalit-hemnani-219b41286 | drafted | WhatsApp first; Abu Dhabi RE + facilities mgmt since 1996; site hayattgroup.ae |
+| 2026-12-02 | Property Finders Real Estate (PFRE) | pfre.ae | 76 | #4+#7 Administrator cum Secretary, leasing team (11-23): tenant docs, renewal notices, records | Risha Gunasekara | General Manager | leasing@propertyfindersltd.co.uk | PUBLIC (website) | office +971 4 353 3229 (website, Maps); no WhatsApp | drafted | email only; Bur Dubai property mgmt; UK sister co. |
+| 2026-12-02 | Belhasa Stones & Concrete Flooring | unknown | 68 | #4 Admin Coordinator (11-26) | — | — | — | — | — | not-selected | Sharjah; possibly part of large Belhasa group |
+| 2026-12-02 | We Movers | unknown | 66 | #4 Accounts Assistant (11-11) | — | — | — | — | — | not-selected | Abu Dhabi movers |
+| 2026-12-02 | Inox Arabian Technical Services LLC | unknown | 63 | #4 Office Administrator (11-24) | — | — | — | — | — | not-selected | Al Quoz |
+| 2026-12-02 | Allfood Foodstuff Trading LLC | unknown | 58 | #4 Archives Clerk / Accounts Assistant (11-16) | — | — | allfooduae@gmail.com (job post, not business) | — | — | not-selected | document archive = RAG fit |
+| 2026-12-02 | D2B Building Contracting LLC | unknown | 58 | #4 Office Administrator (11-13) | — | — | — | — | — | not-selected | |
+| 2026-12-02 | Euro Gulf Safety Consultant | unknown | 53 | #4 Administrator (11-24): quotations, LPO follow-up | — | — | — | — | — | not-selected | Abu Dhabi |
+| 2026-12-02 | YoSH | unknown | 53 | #4+#7 Recruitment Administrator (11-09) | — | — | — | — | — | not-selected | industry/size unclear |
