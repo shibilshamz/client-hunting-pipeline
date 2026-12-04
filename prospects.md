@@ -182,3 +182,13 @@ Status: `not-selected` · `unverified` · `drafted` · `sent` · `replied` · `n
 | 2026-12-02 | D2B Building Contracting LLC | unknown | 58 | #4 Office Administrator (11-13) | — | — | — | — | — | not-selected | |
 | 2026-12-02 | Euro Gulf Safety Consultant | unknown | 53 | #4 Administrator (11-24): quotations, LPO follow-up | — | — | — | — | — | not-selected | Abu Dhabi |
 | 2026-12-02 | YoSH | unknown | 53 | #4+#7 Recruitment Administrator (11-09) | — | — | — | — | — | not-selected | industry/size unclear |
+| 2026-12-04 | La Capitale Real Estate | lacapitaledubai.com | 88 | #1 AI Automation Specialist (12-01): n8n/Make workflows for agent-recruitment outreach + auto-posting | Kunal Puri | Founder & CEO | kunal@lacapitaledubai.com | VERIFIED (Lusha A+) | WA +971523396559 (website); office +971 4 566 7894; mobile +971 50 888 5327 (contact page); info@lcdubai.com; linkedin.com/in/kunalpuri-dubai | drafted | WhatsApp first; Dubai Media City brokerage; also uses lcdubai.com; wants a full-time automation hire — pitch as fixed project |
+| 2026-12-04 | Sydney Medical Center L.L.C | sydneymc.com | 76 | #4 Patient Retention & Experience Specialist (12-01): refunds/cancellations in Odoo + weekly report | Nouran Ahmed | Medical Director | ahmed@sydneymc.com | VERIFIED (RocketReach A) | WA +971566800109 (website wa.me); info@sydneymc.com; linkedin.com/in/nouran-ahmed-5a88071b7 | drafted | WhatsApp first; Al Garhoud aesthetic/multi-specialty clinic, 11-50 staff; uses Odoo |
+| 2026-12-04 | STEIGENS GENERAL TRADING LLC | unknown | 73 | #4+#7 Procurement Executive (12-01): supplier quote comparison sheets | — | — | — | — | — | not-selected | 3rd place; good next-run candidate |
+| 2026-12-04 | Comolounge | unknown | 68 | #4 HR Coordinator (11-29) | — | — | — | — | — | not-selected | Al Ain lounge / F&B |
+| 2026-12-04 | Doctor Insight Medical Center | unknown | 66 | #4 Patient Coordinator (11-17) | — | — | — | — | — | not-selected | |
+| 2026-12-04 | Allure Personal Care Center | unknown | 66 | #4 Patient Coordinator (11-18) | — | — | — | — | — | not-selected | |
+| 2026-12-04 | Carhub Auto Accessories LLC | unknown | 63 | #4 HR Coordinator (11-20): CV screening, Excel attendance reports | — | — | — | — | — | not-selected | HR CV pipeline fit |
+| 2026-12-04 | New Age General Contracting Cleaning LLC | unknown | 63 | #4 Procurement Coordinator (11-14) | — | — | — | — | — | not-selected | Abu Dhabi |
+| 2026-12-04 | Walnut for Diet Food Services LLC | unknown | 58 | #4 Receptionist / patient coordinator (11-17) | — | — | — | — | — | not-selected | Abu Dhabi |
+| 2026-12-04 | German Steel Cont LLC | unknown | 53 | #4 HR Assistant cum Camp Coordinator (11-21) | — | — | — | — | — | not-selected | Ajman |
