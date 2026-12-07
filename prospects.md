@@ -192,3 +192,14 @@ Status: `not-selected` · `unverified` · `drafted` · `sent` · `replied` · `n
 | 2026-12-04 | New Age General Contracting Cleaning LLC | unknown | 63 | #4 Procurement Coordinator (11-14) | — | — | — | — | — | not-selected | Abu Dhabi |
 | 2026-12-04 | Walnut for Diet Food Services LLC | unknown | 58 | #4 Receptionist / patient coordinator (11-17) | — | — | — | — | — | not-selected | Abu Dhabi |
 | 2026-12-04 | German Steel Cont LLC | unknown | 53 | #4 HR Assistant cum Camp Coordinator (11-21) | — | — | — | — | — | not-selected | Ajman |
+| 2026-12-07 | RJ Clinics (Royal Jubilee Medical Center LLC) | rj-clinics.com | 76 | #4+#7 Patient Coordinator (11-27): reminders, follow-ups, daily inquiry report | — | — | info@rj-clinics.com | PUBLIC (website) | WA +971567829292 (website WhatsApp button) | drafted | WhatsApp first; Madina Mall, Muhaisnah 4 Dubai; no decision-maker in RocketReach/Lusha |
+| 2026-12-07 | Aurora Vacation Homes Rentals LLC | auroramanagement.ae | 71 | #4+#7 Brokerage Operations & Listings Manager (11-07): permits, CRM duplicates, weekly reports | — | — | info@auroramanagement.ae | PUBLIC (website) | WA +971547848700 (website wa.me); also auroradxb.ae | drafted | WhatsApp first; holiday homes (35+) launching a brokerage; no decision-maker in RocketReach/Lusha |
+| 2026-12-07 | Crystal Bay Real Estate LLC | crystalbay.ae? | 76 | #4+#7 Administrator (11-26): sales docs, property database, sales reports | — | — | — | — | — | not-selected | domain unclear (crystalbay.ae = Crystal Bay Development); only BD manager + office assistant in RocketReach |
+| 2026-12-07 | Dio Life Home Health Care | unknown | 66 | #4 Office Administrator (11-15) | — | — | — | — | — | not-selected | |
+| 2026-12-07 | Swaad Station Restaurant | unknown | 63 | #4 Document Controller (11-27) | — | — | — | — | — | not-selected | |
+| 2026-12-07 | Four B Logistics FZCO | unknown | 63 | #4 EA / events coordinator (11-25) | — | — | — | — | — | not-selected | |
+| 2026-12-07 | Amotthedon Electrical Appliances Trading | unknown | 58 | #4 Document Controller (11-17) | — | — | — | — | — | not-selected | |
+| 2026-12-07 | Northland Building Material | unknown | 58 | #4 Document Controller (11-15) | — | — | — | — | — | not-selected | Al Quoz |
+| 2026-12-07 | Prosports | unknown | 58 | #4 Sales Administrator (11-22) | — | — | — | — | — | not-selected | Sharjah |
+| 2026-12-07 | Kinetics Middle East LLC | unknown | 53 | IT & Automation Specialist (11-30) | — | — | — | — | — | not-selected | in-house IT support hire; likely large group |
+| 2026-12-07 | MOOEi / OVO Fashion Trading (OVO Signature) | ovosignature.com | — | AI & Automation Engineer (11-28) | — | — | — | — | — | not-selected | EXCLUDED: sells websites/e-commerce/inventory systems to fashion brands (competitor-ish) |
