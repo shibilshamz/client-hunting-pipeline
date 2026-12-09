@@ -203,3 +203,10 @@ Status: `not-selected` · `unverified` · `drafted` · `sent` · `replied` · `n
 | 2026-12-07 | Prosports | unknown | 58 | #4 Sales Administrator (11-22) | — | — | — | — | — | not-selected | Sharjah |
 | 2026-12-07 | Kinetics Middle East LLC | unknown | 53 | IT & Automation Specialist (11-30) | — | — | — | — | — | not-selected | in-house IT support hire; likely large group |
 | 2026-12-07 | MOOEi / OVO Fashion Trading (OVO Signature) | ovosignature.com | — | AI & Automation Engineer (11-28) | — | — | — | — | — | not-selected | EXCLUDED: sells websites/e-commerce/inventory systems to fashion brands (competitor-ish) |
+| 2026-12-09 | Seven Century Real Estate Brokers LLC | sevencentury.com | 71 | #4+#7 Real Estate Administrator (11-16) | Naghmeh Sheikholeslami | CEO | naghmeh@sevencentury.com | VERIFIED | WA 97144520077 (website WA link); office 04 452 0077; info@SevenCentury.com | drafted | WhatsApp first |
+| 2026-12-09 | Blue Ocean Holiday Homes Rental LLC | blueoceanholidayhomes.com | 71 | #4+#7 Operations Coordinator (11-16) | — | — | info@blueoceanholidayhomes.com | PUBLIC | WA +971562818059 (website wa.me); mobile +971509739320; office 04 770 7838 | drafted | WhatsApp first |
+| 2026-12-09 | The Food & Beverage Group (FAB Group / DEAL Holdings) | thefoodandbeverage.group | 85 | #2 HR Coordinator (12-04) + 2 recruitment roles | — | — | — | UNVERIFIED | partners@ / pr@ only; web form (Vendors option) | unverified | no decision-maker email; already uses Teamtailor AI careers platform |
+| 2026-12-09 | Al Waha Hygiene | alwahahygiene.ae | 68 | #4+#7 Operations Coordinator, Odoo reports (11-26) | — | — | — | — | WA 054 581 7048 (job post, CV line); cv@alwahahygiene.ae | not-selected | Abu Dhabi cleaning/pest/FM |
+| 2026-12-09 | Patriot Group | unknown | 68 | #4+#7 Operations Coordinator (11-30) | — | — | — | — | — | not-selected | Abu Dhabi luxury transport |
+| 2026-12-09 | Ribbonaira | unknown | 63 | #4 Operations Coordinator (11-27) | — | — | — | — | — | not-selected | Abu Dhabi F&B/events |
+| 2026-12-09 | Zahr Freighters | unknown | 60 | #4+#7 Logistics Executive (11-30) | — | — | — | — | — | not-selected | no website found |
