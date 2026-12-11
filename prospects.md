@@ -210,3 +210,8 @@ Status: `not-selected` · `unverified` · `drafted` · `sent` · `replied` · `n
 | 2026-12-09 | Patriot Group | unknown | 68 | #4+#7 Operations Coordinator (11-30) | — | — | — | — | — | not-selected | Abu Dhabi luxury transport |
 | 2026-12-09 | Ribbonaira | unknown | 63 | #4 Operations Coordinator (11-27) | — | — | — | — | — | not-selected | Abu Dhabi F&B/events |
 | 2026-12-09 | Zahr Freighters | unknown | 60 | #4+#7 Logistics Executive (11-30) | — | — | — | — | — | not-selected | no website found |
+| 2026-12-11 | GDS Prestige FZC | gdsprestige.com | 80 | #1+#7 Supply Chain & Data Coordinator (11-27) | Wasem al Ghazi | Managing Partner | info@gdsprestige.com | PUBLIC | office +971 6 765 8877; HR@gdsprestige.com | drafted | Sharjah fragrance distributor; no WhatsApp number |
+| 2026-12-11 | Benchmark Pest Control & Cleaning Services LLC | pestprouae.com | 73 | #4+#7 Sales & Admin Co-ordinator (12-06) | Lal Sivram | Technical Director | lals@pestprouae.com | VERIFIED | office +971 4 235 5937; info@pestprouae.com | drafted | no WhatsApp number |
+| 2026-12-11 | Falcon Dealz | unknown | 76 | #4+#7 PRO / Data Entry Officer (11-28) | — | — | — | — | — | not-selected | no website found |
+| 2026-12-11 | Floorworld LLC | floorworld.com | 73 | #4+#7 Commercial Sales Coordinator (12-07) | — | — | — | — | office +971 4 889 5661 | not-selected | flooring/fit-out, DIP |
+| 2026-12-11 | Company Formation CSP | unknown | 71 | #4+#7 Admin & Operations Executive (11-23) | — | — | — | — | — | not-selected | Jumeirah PRO/business setup |
