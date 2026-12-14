@@ -215,3 +215,14 @@ Status: `not-selected` · `unverified` · `drafted` · `sent` · `replied` · `n
 | 2026-12-11 | Falcon Dealz | unknown | 76 | #4+#7 PRO / Data Entry Officer (11-28) | — | — | — | — | — | not-selected | no website found |
 | 2026-12-11 | Floorworld LLC | floorworld.com | 73 | #4+#7 Commercial Sales Coordinator (12-07) | — | — | — | — | office +971 4 889 5661 | not-selected | flooring/fit-out, DIP |
 | 2026-12-11 | Company Formation CSP | unknown | 71 | #4+#7 Admin & Operations Executive (11-23) | — | — | — | — | — | not-selected | Jumeirah PRO/business setup |
+| 2026-12-14 | J K Management Consultancies Est | jkmanagement.ae | 93 | #1+#2 CRM Executive (12-04; automated follow-up reminders, reduce manual work) + Operations & Registrations Exec (12-08) | — | — | info@jkconsultations.com | PUBLIC (website) | WA +971551187986 (website wa.me); WA +971522080347 (website wa.me, registrations); mobile +971 52 248 8528; office +971 4 326 1737 | drafted | WhatsApp first; business setup/PRO, Port Saeed; also resells an ERP |
+| 2026-12-14 | Wadan Developments (Wadan Real Estate Development LLC) | wadan.ae | 78 | #4+#7 CRM & Collections Executive (11-24) | Khalid Bhatti | Director of Finance | khalid.b@wadan.ae | VERIFIED | WA 9718007744 (website WhatsApp link, 800 sales line); hello@wadan.ae | drafted | developer, ~68 staff; WhatsApp is a sales line, email may be better |
+| 2026-12-14 | Al Faris Used Cars Tr. | carsalfaris.com | 70 | #2 Accounts Assistant (11-21) + Assistant Accountant (11-20) | — | — | — | — | phone +971 50 142 2151 (Google Maps snippet) | not-selected | Sharjah used cars |
+| 2026-12-14 | ASG Commercial Properties LLC | unknown | 66 | #4 Accounts Assistant (11-18) | — | — | — | — | WA 056 646 9345 (job post, CV line) | not-selected | Al Quoz |
+| 2026-12-14 | Erick Trading | unknown | 63 | #4 Accounts Assistant (12-02) | — | — | — | — | — | not-selected | Sharjah |
+| 2026-12-14 | Ajwan Al Madeena Trading | unknown | 63 | #4 Accounts Assistant cum Sales Coordinator (12-03) | — | — | — | — | — | not-selected | Sharjah, part-time post |
+| 2026-12-14 | iEnglish Language Institute | unknown | 58 | Recruitment & Onboarding Coordinator (11-23) | — | — | — | — | — | not-selected | training centre Dubai |
+| 2026-12-14 | Number One Events Management LLC | unknown | 58 | #4 Admin Asst – Procurement & Accounts (11-15) | — | — | — | — | — | not-selected | Sharjah |
+| 2026-12-14 | Al Lulu Int. Marbles LLC | unknown | 58 | #4 Assistant Accountant (11-25) | — | — | — | — | — | not-selected | Sharjah |
+| 2026-12-14 | Astron Certification LLC | unknown | 48 | #4 Recruitment Coordinator (11-23) | — | — | — | — | — | not-selected | Abu Dhabi certification body |
+| 2026-12-14 | venusgroupuae | unknown | 48 | #4 Accounts Assistant (11-17) | — | — | — | — | — | not-selected | Abu Dhabi |
